@@ -18,12 +18,5 @@
 .sidewall-example strong{font-size:clamp(1.6rem,3vw,2rem);letter-spacing:.025em;color:var(--navy)}
 .sidewall-guide .sidewall-note{font-size:.8rem}
 @media(max-width:760px){.sidewall-guide{grid-template-columns:1fr;padding:18px 22px 26px;gap:20px}.sidewall-guide-photo{max-width:390px}.sidewall-guide h2 br{display:none}.sidewall-guide .eyebrow{font-size:.7rem}}
-.spec-table{min-width:900px}
-.spec-table td{vertical-align:top}
-.spec-table th:last-child{width:36%;min-width:310px}
-.spec-explanation{line-height:1.7;background:#f8fafd;color:#364e68}
-.spec-explanation span{display:block;font-size:.8rem}
-.spec-explanation span:first-child{font-weight:700;color:var(--navy)}
-.spec-reading-note{font-size:.8rem;line-height:1.8;margin:14px 0;color:var(--muted)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 @media print{.topline,.menu-toggle,.site-header nav,.site-header .button,.actions,.pagination,.filter-form,.cta,.site-footer,dialog{display:none!important}.container{width:100%}.product-grid{grid-template-columns:repeat(2,1fr)}.product-card,.evidence-grid article{break-inside:avoid}.table-scroll{overflow:visible}body{font-size:12pt}}
