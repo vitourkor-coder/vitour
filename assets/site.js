@@ -81,7 +81,11 @@
     modelCell.append(modelLink);
     const sizeCell = el('td'); sizeCell.append(el('strong', row.size));
     const detailsCell = el('td', row.details);
-    tr.append(modelCell, sizeCell, detailsCell); fragment.append(tr);
+    const explanationCell = el('td', undefined, 'spec-explanation');
+    for (const part of row.explanation || ['표기 설명 확인 필요']) {
+      explanationCell.append(el('span', part));
+    }
+    tr.append(modelCell, sizeCell, detailsCell, explanationCell); fragment.append(tr);
   }
   tbody.append(fragment);
   get('size-table').hidden = matches.length === 0;
